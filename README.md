@@ -297,9 +297,11 @@ and rollback checks in [Release testing](docs/RELEASE_TESTING.md). Copy the reus
 against the exact release commit under test. Releases follow the `vYYYY.MM.N` Calendar Versioning
 and Git Flow process documented in [Gitflow Policy](docs/GITFLOW.md).
 
-For the v2026.11.1 candidate, see the [proposed release notes](docs/releases/v2026.11.1.md)
+The current release is v2026.11.1. See its [release notes](docs/releases/v2026.11.1.md)
 and [version-specific acceptance checklist](docs/releases/v2026.11.1-acceptance.md).
-Manual acceptance is pending; record results outside the tested checkout.
+For the v2027.01.0 candidate, see the [proposed release notes](docs/releases/v2027.01.0.md)
+and its [acceptance checklist](docs/releases/v2027.01.0-acceptance.md).
+Record acceptance results outside the tested checkout.
 
 CI parses the bootstrap using Windows PowerShell 5.1 and runs the full validation in PowerShell 7.
 Actions are pinned to commits; Dependabot proposes weekly updates against develop. Analyzer
@@ -310,6 +312,15 @@ acceptance. `tests/analyzer-warning-baseline.json` caps production-code warnings
 variable assignment, Invoke-Expression, null comparisons and empty catch blocks. Increases fail
 CI; tests and remaining style rules stay informational. Lower the limits as existing debt is
 removed. Raising a limit requires explicit review and justification in the PR.
+
+## Related repositories
+
+The same owner keeps one dotfiles repository per platform. All of them follow the gitflow,
+Conventional Commits and `vYYYY.MM.N` Calendar Versioning policy documented here, ship the same
+`git-hooks`, and validate every pull request in CI; this repository is the reference.
+
+- [dotfiles-linux](https://github.com/abrioso/dotfiles-linux) — Ubuntu/Debian and RHEL/Fedora workstations and servers (zsh, stow, shellcheck CI)
+- [dotfiles-termux](https://github.com/abrioso/dotfiles-termux) — Android Termux (same zsh, vim and Git defaults as dotfiles-linux)
 
 ## Feedback
 
