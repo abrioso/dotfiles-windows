@@ -299,6 +299,8 @@ and Git Flow process documented in [Gitflow Policy](docs/GITFLOW.md).
 
 The current release is v2026.11.1. See its [release notes](docs/releases/v2026.11.1.md)
 and [version-specific acceptance checklist](docs/releases/v2026.11.1-acceptance.md).
+For the v2027.01.0 candidate, see the [proposed release notes](docs/releases/v2027.01.0.md)
+and its [acceptance checklist](docs/releases/v2027.01.0-acceptance.md).
 Record acceptance results outside the tested checkout.
 
 CI parses the bootstrap using Windows PowerShell 5.1 and runs the full validation in PowerShell 7.
